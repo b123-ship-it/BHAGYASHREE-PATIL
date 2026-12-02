@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Academic Consortium",
+  "description": "Integrated 3D inter-university student research and project governance platform across 50 partner universities and 40 capstone projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
